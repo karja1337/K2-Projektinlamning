@@ -1,8 +1,14 @@
 USE EventFlowDB;
 GO
 
--- Skapar procedur som visar planerade evenemang inom en kategori.
--- Hämtar data från View: vw_AllScheduledEventDetails
+-- Verksamhetsfråga: 
+    -- Procedur som visar alla planerade evenemang och dess detaljer som hör till ett visst kategori.
+-- En resultatrad representerar: 
+    -- Ett evenemang med det angivna kategori-id:t.
+-- Förväntat resultat: 
+    -- Evenemangen och alla dess detaljer inom ett kategori.
+-- Så verifierades resultatet:
+    -- Testas med @CategoryId = 3.
 CREATE PROCEDURE usp_GetScheduledEventByCategory
 	@CategoryId INT
 AS
