@@ -1,15 +1,15 @@
 USE EventFlowDB;
 GO
 
--- Vy som visar alla planerade evenemang och dess detaljer.
-	-- En rad representerar ett planerat evenemang och alla detaljer.
-	-- Tabeller som används: 
-		--ScheduledEvent, 
-		--Organizer, 
-		--EventLocation, 
-		--EventDetail, 
-		--Category
-	-- Vyn har testats med SELECT * FROM vw_AllScheduledEventDetails.
+-- Verksamhetsfråga: 
+    -- Vy som visar alla planerade evenemang och dess detaljer.
+-- En resultatrad representerar: 
+    -- En rad representerar ett planerat evenemang och alla detaljer.
+-- Förväntat resultat: 
+    -- Alla planerade evenemang och dess detaljer.
+-- Så verifierades resultatet:
+    -- Vyn har testats med SELECT * FROM vw_AllScheduledEventDetails.
+	
 CREATE VIEW vw_AllScheduledEventDetails
 AS
 SELECT
