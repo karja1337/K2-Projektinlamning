@@ -5,7 +5,6 @@
 **Skapad:** `📆 2026-10-05`\
 **Avslutad:** `📆 2026-12-01`\
 **Utvecklad av:** 
-[`Emmased`](https://github.com/Emmased) 
 [`etc-ludwig`](https://github.com/etc-ludwig) 
 [`Jaktlund96`](https://github.com/Jaktlund96) 
 [`karja1337`](https://github.com/karja1337) 
