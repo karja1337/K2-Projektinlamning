@@ -76,3 +76,15 @@ CREATE TABLE Registration
 	FOREIGN KEY (ScheduledEventId)
 		REFERENCES ScheduledEvent (ScheduledEventId)
 );
+
+-- Trigger table
+CREATE TABLE ScheduledEventLog (
+    LogId INT IDENTITY(1,1) PRIMARY KEY,
+    ScheduledEventId INT,
+    StartDate DATE,
+    StartTime TIME,
+    OrganizerId INT,
+    EventLocationId INT,
+    EventDetailId INT,
+    LogTime DATETIME2 DEFAULT GETDATE(),
+);
