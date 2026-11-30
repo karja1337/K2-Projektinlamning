@@ -1,4 +1,14 @@
 # Sprint Goals
+## Sprint goal 6: Release
+Vårt fokus är att förbereda projektet för release. Det innebär att färdigställa en Release Candidate, verifiera projektets centrala användarflöde, kontrollerat kod och dokumentation och planerat kommande redovisning.
+
+Vi tror att det är viktigt för att ge kunden en bra produkt.
+
+Detta bekräftas när acceptanskriterier är gjorda och våra user-stories är done.
+
+1 vecka
+
+
 ## Sprint goal 5: API
 Vårt fokus är att koppla API datan till vår evenemangslista som ska hämta den fiktiva informationen och lägga det i ett kort per evenemang.
 Vi ska implementera rimlig felhantering, visa lämplig data samt skapa dokumentation för API.
